@@ -2,7 +2,7 @@
 """
 record.py — file the data Claude extracted from receipt photos.
 
-Each receipt becomes its own tab in the per-vendor workbook  Reciepts/<Vendor>.xlsx,
+Each receipt becomes its own tab in the per-vendor workbook  Receipts/<Vendor>.xlsx,
 named by the invoice date and laid out like a copy of the paper receipt. The
 line-item table carries a "Price Change" column that is auto-filled by comparing
 each item number against the most recent earlier dated tab in the same workbook
@@ -26,7 +26,7 @@ from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 
 # --- Paths (fixed to the SSFM2 layout) -------------------------------------
-HERE = os.path.dirname(os.path.abspath(__file__))      # .../SSFM2/Reciepts
+HERE = os.path.dirname(os.path.abspath(__file__))      # .../SSFM2/Receipts
 SSFM2 = os.path.dirname(HERE)                           # .../SSFM2
 PUT_HERE = os.path.join(SSFM2, "putHere")
 PROCESSED = os.path.join(PUT_HERE, "processed")

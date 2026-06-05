@@ -11,10 +11,10 @@ the photos. Never make the script read images.
 
 ## Paths (fixed)
 - Drop folder:   `~/SSFM2/putHere`
-- Project:       `~/SSFM2/Reciepts`
-- Python:        `~/SSFM2/Reciepts/venv/bin/python`
-- Recorder:      `~/SSFM2/Reciepts/record.py`
-- Workbooks live in `Reciepts/` as `<Vendor>.xlsx` (one per vendor).
+- Project:       `~/SSFM2/Receipts`
+- Python:        `~/SSFM2/Receipts/venv/bin/python`
+- Recorder:      `~/SSFM2/Receipts/record.py`
+- Workbooks live in `Receipts/` as `<Vendor>.xlsx` (one per vendor).
 - Processed photos go to `putHere/processed/<Vendor>/`.
 
 ## Steps
@@ -24,7 +24,7 @@ the photos. Never make the script read images.
    **or** `.pdf`. If there are none, tell the user there's nothing to process
    and stop.
 
-2. **Note existing vendors.** `ls Reciepts/*.xlsx` to see which vendor
+2. **Note existing vendors.** `ls Receipts/*.xlsx` to see which vendor
    workbooks already exist. Use these exact names when a new photo is from a
    vendor you already have a workbook for, so the same vendor always lands in
    the same file (e.g. don't create `Coca Cola.xlsx` if `Coca-Cola.xlsx`
@@ -104,8 +104,8 @@ the photos. Never make the script read images.
 
 5. **Run the recorder:**
    ```
-   ~/SSFM2/Reciepts/venv/bin/python \
-     ~/SSFM2/Reciepts/record.py \
+   ~/SSFM2/Receipts/venv/bin/python \
+     ~/SSFM2/Receipts/record.py \
      /tmp/ssfm2_receipts.json
    ```
    For each receipt it creates a new tab in the vendor workbook **named by the
