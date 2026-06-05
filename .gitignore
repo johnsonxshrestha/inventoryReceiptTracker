@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Never commit real receipt data / scans
+putHere/
+*.heic
+*.HEIC
